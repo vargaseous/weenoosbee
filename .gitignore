@@ -1,0 +1,13 @@
+# macOS Finder metadata
+.DS_Store
+
+# Swift Package Manager build artifacts
+.build/
+
+# Locally assembled app bundle
+dist/
+
+# AI pair-programming scaffolding (not part of the public release)
+INSTRUCTIONS.md
+log_prompt.py
+pairAI_docs/
